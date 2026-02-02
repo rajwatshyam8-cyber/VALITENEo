@@ -3,17 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <title>Valentine</title>
-
 <style>
 body{
-    background: linear-gradient(to bottom, #fbc2eb, #a6c1ee);
-    font-family: Arial;
+    margin:0;
     height:100vh;
+    background: url("bg.jpg") no-repeat center center/cover;
+    font-family: 'Segoe UI', 'Poppins', cursive;
     display:flex;
     justify-content:center;
     align-items:center;
-    margin:0;
 }
+
+.box{
+    background: rgba(255, 182, 193, 0.9); /* pink card */
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+    width:300px;
+}
+
+h1{
+    color:#b30059;
+    font-size:28px;
+    letter-spacing:2px; /* alphabet style feel */
+}
+
+h2{
+    color:#800040;
+    font-weight:500;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    margin:10px;
+}
+
+#yes{
+    background:#ff2f68;
+    color:white;
+}
+
+#no{
+    background:#ffd6e7;
+    color:#800040;
+    position:absolute;
+}
+
+#msg{
+    margin-top:15px;
+    color:#800040;
+    font-weight:600;
+}
+</style>
+
 
 .box{
     background:white;
@@ -53,7 +100,8 @@ button{
 <body>
 
 <div class="box">
-    <h1>❤️ Anushka ❤️</h1>
+    <h1>💖 SHYAM 💖</h1>
+
     <h2>Will you be my Valentine?</h2>
 
     <button id="yes" onclick="yesClick()">Yes 💖</button>
